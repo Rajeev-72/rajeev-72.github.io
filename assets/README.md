@@ -1,5 +1,6 @@
 # Project Assets
 
 This folder contains graphical assets for Rajeev Mangal's portfolio:
-- `hero_tech_visual.png`: Generated abstract tech-visual illustrating artificial intelligence and machine learning neural nets.
-- `portfolio_preview.png`: Metadata screenshot for link previews on LinkedIn/Twitter sharing cards.
+- `portfolio_preview.png`: 1200×630 Open Graph / Twitter preview card image (true PNG).
+
+The hero visual uses a crisp, responsive inline SVG neural network illustration that adapts automatically to light and dark themes.

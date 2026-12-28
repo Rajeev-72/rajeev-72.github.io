@@ -4,46 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rajeev Mangal | AI/ML Engineer | Python Developer</title>
-    
+
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Rajeev Mangal is a final-year BCA student at Galgotias University specializing in Python, Machine Learning, Data Analysis, and building AI/ML projects.">
-    <meta name="keywords" content="Rajeev Mangal, AI, ML, Machine Learning, Python Developer, Data Analyst, BCA student, Galgotias University, Portfolio, Intern, AI/ML Engineer">
+    <meta name="description" content="Rajeev Mangal is a BCA student at Galgotias University (CGPA 8.2/10) specializing in Python, Machine Learning, Data Analysis, and full-stack AI applications.">
+    <meta name="keywords" content="Rajeev Mangal, AI, ML, Machine Learning, Python Developer, Data Analyst, BCA student, Galgotias University, Portfolio, Intern, AI/ML Engineer, Full-Stack">
     <meta name="author" content="Rajeev Mangal">
-    
-    <!-- Open Graph Tags (for sharing link preview) -->
+
+    <!-- Open Graph Tags (replace URL with your live deployed portfolio domain) -->
     <meta property="og:title" content="Rajeev Mangal | AI/ML Engineer | Python Developer">
-    <meta property="og:description" content="Final-year BCA student focused on Machine Learning, Python, and Data Analysis. Explore my projects, skills, and coding experience.">
-    <meta property="og:image" content="assets/portfolio_preview.png">
-    <meta property="og:url" content="https://github.com/Rajeev-72">
+    <meta property="og:description" content="BCA student (CGPA 8.2/10) focused on Machine Learning, Python, Data Analysis, and full-stack AI apps. Explore my projects, live demos, and resume.">
+    <meta property="og:image" content="https://rajeev-72.github.io/assets/portfolio_preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://rajeev-72.github.io/">
     <meta property="og:type" content="website">
-    
+
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rajeev Mangal | AI/ML Engineer | Python Developer">
-    <meta name="twitter:description" content="Final-year BCA student focused on Machine Learning, Python, and Data Analysis. Explore my projects, skills, and coding experience.">
-    <meta name="twitter:image" content="assets/portfolio_preview.png">
+    <meta name="twitter:description" content="BCA student (CGPA 8.2/10) focused on Machine Learning, Python, Data Analysis, and full-stack AI apps. Explore my projects, live demos, and resume.">
+    <meta name="twitter:image" content="https://rajeev-72.github.io/assets/portfolio_preview.png">
 
-    <!-- Google Fonts: Outfit for sleek modern tech style -->
+    <!-- Google Fonts: Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
-    
-    <!-- Lucide Icons CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+
+    <!-- Lucide Icons CDN (pinned version; brand icons use inline SVG) -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@1.96.0/dist/umd/lucide.min.js" defer></script>
 </head>
 <body>
 
     <!-- Sticky Navigation Bar -->
     <header class="header" id="header">
-        <nav class="nav container">
+        <nav class="nav container" aria-label="Main Navigation">
             <a href="#home" class="nav__logo">
-                <span class="logo__icon">&lt;/&gt;</span>
+                <span class="logo__icon" aria-hidden="true">&lt;/&gt;</span>
                 <span class="logo__text">Rajeev<span class="highlight">.M</span></span>
             </a>
-            
+
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
@@ -54,24 +57,24 @@
                     <li class="nav__item"><a href="#resume" class="nav__link">Resume</a></li>
                     <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
                 </ul>
-                <div class="nav__close" id="nav-close">
+                <button type="button" class="nav__close" id="nav-close" aria-label="Close navigation menu">
                     <i data-lucide="x"></i>
-                </div>
+                </button>
             </div>
-            
+
             <div class="nav__btns">
                 <!-- Theme Toggle Button -->
-                <button class="change-theme" id="theme-button" aria-label="Toggle Light/Dark Theme">
+                <button type="button" class="change-theme" id="theme-button" aria-label="Toggle Light/Dark Theme">
                     <i data-lucide="sun" id="theme-icon-sun"></i>
                     <i data-lucide="moon" id="theme-icon-moon" style="display: none;"></i>
                 </button>
-                
+
                 <a href="#contact" class="nav__cta-btn">Let's Connect</a>
-                
-                <!-- Toggle Button for Mobile Navigation -->
-                <div class="nav__toggle" id="nav-toggle">
+
+                <!-- Mobile Navigation Toggle -->
+                <button type="button" class="nav__toggle" id="nav-toggle" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false">
                     <i data-lucide="menu"></i>
-                </div>
+                </button>
             </div>
         </nav>
     </header>
@@ -86,91 +89,97 @@
                     <span class="hero__subtitle">Hi, I'm Rajeev Mangal</span>
                     <h1 class="hero__title">AI/ML Engineer <br> <span class="highlight-gradient">Python Developer</span> <br> Machine Learning Enthusiast</h1>
                     <p class="hero__description">
-                        Final-year BCA student focused on Machine Learning, Python, Data Analysis, and problem solving. I build practical machine learning projects and continuously strengthen my programming and data skills.
+                        Computer Applications student with hands-on experience in Python, Machine Learning, and Data Analysis. I build practical ML pipelines, interactive dashboards, and full-stack AI applications.
                     </p>
-                    
+
                     <div class="hero__actions">
                         <a href="#projects" class="btn btn--primary">
                             <span>View My Projects</span>
                             <i data-lucide="arrow-right"></i>
                         </a>
-                        <a href="Rajeev_Mangal_Resume.pdf" target="_blank" class="btn btn--secondary" download="Rajeev_Mangal_Resume.pdf">
+                        <a href="Rajeev_Mangal_Resume.pdf" class="btn btn--secondary" download="Rajeev_Mangal_Resume.pdf">
                             <span>Download Resume</span>
                             <i data-lucide="download"></i>
                         </a>
                     </div>
-                    
+
                     <div class="hero__cta-mini">
                         <span class="hero__cta-text">Have a role/internship?</span>
                         <a href="#contact" class="hero__cta-link">Contact Me <i data-lucide="arrow-up-right"></i></a>
                     </div>
 
-                    <!-- Professional Social Links -->
+                    <!-- Social Links (inline SVGs for reliable brand icons) -->
                     <div class="hero__social">
-                        <a href="https://github.com/Rajeev-72" target="_blank" class="hero__social-icon" title="GitHub" aria-label="GitHub">
-                            <i data-lucide="github"></i>
+                        <a href="https://github.com/Rajeev-72" target="_blank" rel="noopener noreferrer" class="hero__social-icon" title="GitHub" aria-label="GitHub profile">
+                            <svg class="brand-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" class="hero__social-icon" title="LinkedIn" aria-label="LinkedIn">
-                            <i data-lucide="linkedin"></i>
+                        <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" rel="noopener noreferrer" class="hero__social-icon" title="LinkedIn" aria-label="LinkedIn profile">
+                            <svg class="brand-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
                         </a>
-                        <a href="mailto:rajeevmangal1510@gmail.com" class="hero__social-icon" title="Email" aria-label="Email">
+                        <a href="mailto:rajeevmangal1510@gmail.com" class="hero__social-icon" title="Email" aria-label="Send email to Rajeev Mangal">
                             <i data-lucide="mail"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- Professional AI/Technology Visual on the Right -->
+                <!-- Clean Animated Neural Network SVG Visual (zero typo risk, theme-aware) -->
                 <div class="hero__visual">
                     <div class="visual__blob">
-                        <div class="visual__glow"></div>
-                        <img src="assets/hero_tech_visual.png" alt="AI & Neural Network Abstract Visual" class="visual__img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <!-- Custom modern SVG illustration placeholder when image loads / fails -->
-                        <div class="visual__placeholder" style="display: flex;">
-                            <svg viewBox="0 0 500 500" class="tech-svg">
+                        <div class="visual__glow" aria-hidden="true"></div>
+                        <div class="visual__placeholder">
+                            <svg viewBox="0 0 500 500" class="tech-svg" role="img" aria-label="Abstract animated neural network diagram">
                                 <defs>
                                     <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
                                         <stop offset="0%" stop-color="var(--accent-color)" />
                                         <stop offset="100%" stop-color="var(--accent-secondary)" />
                                     </linearGradient>
                                     <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                        <stop offset="0%" stop-color="rgba(99, 102, 241, 0.15)" />
-                                        <stop offset="100%" stop-color="rgba(6, 182, 212, 0.15)" />
+                                        <stop offset="0%" stop-color="rgba(99, 102, 241, 0.2)" />
+                                        <stop offset="100%" stop-color="rgba(6, 182, 212, 0.2)" />
                                     </linearGradient>
                                 </defs>
-                                <!-- Tech background grid -->
-                                <circle cx="250" cy="250" r="180" stroke="url(#gradient1)" stroke-width="1.5" stroke-dasharray="10 5" fill="none" opacity="0.3"/>
-                                <circle cx="250" cy="250" r="130" stroke="url(#gradient1)" stroke-width="1" fill="none" opacity="0.2"/>
-                                <circle cx="250" cy="250" r="80" stroke="url(#gradient1)" stroke-width="1.5" stroke-dasharray="5 5" fill="none" opacity="0.4"/>
-                                
-                                <!-- Neural Net Nodes -->
+                                <!-- Concentric rings -->
+                                <circle cx="250" cy="250" r="190" stroke="url(#gradient1)" stroke-width="1.5" stroke-dasharray="10 6" fill="none" opacity="0.3"/>
+                                <circle cx="250" cy="250" r="138" stroke="url(#gradient1)" stroke-width="1" fill="none" opacity="0.22"/>
+                                <circle cx="250" cy="250" r="85" stroke="url(#gradient1)" stroke-width="1.5" stroke-dasharray="5 5" fill="none" opacity="0.4"/>
+
+                                <!-- Neural Net Nodes & Edges -->
                                 <g class="network-nodes">
-                                    <!-- Connecting Lines -->
-                                    <line x1="250" y1="120" x2="170" y2="200" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="250" y1="120" x2="330" y2="200" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="170" y1="200" x2="210" y2="300" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="330" y1="200" x2="290" y2="300" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="210" y1="300" x2="250" y2="380" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="290" y1="300" x2="250" y2="380" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.5" />
-                                    <line x1="170" y1="200" x2="290" y2="300" stroke="var(--accent-secondary)" stroke-width="1" stroke-dasharray="4 2" opacity="0.4" />
-                                    <line x1="330" y1="200" x2="210" y2="300" stroke="var(--accent-secondary)" stroke-width="1" stroke-dasharray="4 2" opacity="0.4" />
-                                    <line x1="250" y1="120" x2="250" y2="380" stroke="var(--accent-color)" stroke-width="1" opacity="0.3" />
-                                    
+                                    <line x1="250" y1="95" x2="145" y2="185" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="250" y1="95" x2="355" y2="185" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="145" y1="185" x2="180" y2="320" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="355" y1="185" x2="320" y2="320" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="180" y1="320" x2="250" y2="405" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="320" y1="320" x2="250" y2="405" stroke="var(--accent-color)" stroke-width="1.6" opacity="0.55" />
+                                    <line x1="145" y1="185" x2="320" y2="320" stroke="var(--accent-secondary)" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.45" />
+                                    <line x1="355" y1="185" x2="180" y2="320" stroke="var(--accent-secondary)" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.45" />
+                                    <line x1="250" y1="95" x2="250" y2="405" stroke="var(--accent-color)" stroke-width="1" opacity="0.3" />
+                                    <line x1="145" y1="185" x2="355" y2="185" stroke="var(--accent-secondary)" stroke-width="1" opacity="0.3" />
+                                    <line x1="180" y1="320" x2="320" y2="320" stroke="var(--accent-secondary)" stroke-width="1" opacity="0.3" />
+
                                     <!-- Center Node -->
-                                    <circle cx="250" cy="250" r="45" fill="url(#glowGrad)" stroke="url(#gradient1)" stroke-width="2" />
-                                    <text x="250" y="255" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="20" fill="var(--text-title)">AI</text>
-                                    
-                                    <!-- Surrounding nodes -->
-                                    <circle class="node-pulse" cx="250" cy="120" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    <circle class="node-pulse" cx="170" cy="200" r="10" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    <circle class="node-pulse" cx="330" cy="200" r="10" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    <circle class="node-pulse" cx="210" cy="300" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    <circle class="node-pulse" cx="290" cy="300" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    <circle class="node-pulse" cx="250" cy="380" r="10" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2" />
-                                    
-                                    <!-- Tech Symbols inside Nodes -->
-                                    <circle cx="250" cy="120" r="4" fill="var(--accent-secondary)" />
-                                    <circle cx="210" cy="300" r="4" fill="var(--accent-secondary)" />
-                                    <circle cx="290" cy="300" r="4" fill="var(--accent-secondary)" />
+                                    <circle cx="250" cy="250" r="48" fill="url(#glowGrad)" stroke="url(#gradient1)" stroke-width="2.5" />
+                                    <text x="250" y="258" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="800" font-size="24" fill="var(--text-title)">AI/ML</text>
+
+                                    <!-- Outer Nodes -->
+                                    <circle class="node-pulse" cx="250" cy="95" r="14" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2.5" />
+                                    <circle class="node-pulse" cx="145" cy="185" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2.5" />
+                                    <circle class="node-pulse" cx="355" cy="185" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2.5" />
+                                    <circle class="node-pulse" cx="180" cy="320" r="14" fill="var(--bg-card)" stroke="var(--accent-secondary)" stroke-width="2.5" />
+                                    <circle class="node-pulse" cx="320" cy="320" r="14" fill="var(--bg-card)" stroke="var(--accent-secondary)" stroke-width="2.5" />
+                                    <circle class="node-pulse" cx="250" cy="405" r="12" fill="var(--bg-card)" stroke="var(--accent-color)" stroke-width="2.5" />
+
+                                    <!-- Inner dots -->
+                                    <circle cx="250" cy="95" r="4.5" fill="var(--accent-secondary)" />
+                                    <circle cx="145" cy="185" r="3.5" fill="var(--accent-color)" />
+                                    <circle cx="355" cy="185" r="3.5" fill="var(--accent-color)" />
+                                    <circle cx="180" cy="320" r="4.5" fill="var(--accent-secondary)" />
+                                    <circle cx="320" cy="320" r="4.5" fill="var(--accent-secondary)" />
+                                    <circle cx="250" cy="405" r="3.5" fill="var(--accent-color)" />
                                 </g>
                             </svg>
                         </div>
@@ -182,17 +191,17 @@
         <!-- About Me Section -->
         <section class="about section" id="about">
             <h2 class="section__title">About Me</h2>
-            <span class="section__subtitle">My background & career focus</span>
-            
+            <span class="section__subtitle">My background &amp; career focus</span>
+
             <div class="about__container container grid">
                 <div class="about__info">
                     <p class="about__description">
-                        I am a final-year <strong>Bachelor of Computer Applications (BCA)</strong> student at <strong>Galgotias University</strong> with a strong passion for Artificial Intelligence, Machine Learning, and Python Development. As a fresher, my goal is to bridge the gap between academic theory and practical applications. 
+                        I am a <strong>Bachelor of Computer Applications (BCA)</strong> student at <strong>Galgotias University</strong> (CGPA: 8.2/10) with hands-on experience in Python, Machine Learning, and Data Analysis. My goal is to bridge the gap between theory and practical, deployed AI software.
                     </p>
                     <p class="about__description">
-                        Through hands-on academic projects and personal coding challenges, I have developed solid foundational skills in data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and evaluation. I am highly logical, a structured problem solver, and ready to learn and contribute in entry-level or internship environments.
+                        Through end-to-end projects spanning walk-forward financial forecasting, workforce retention analytics, browser-based nutrition classification, and full-stack AI customer support, I have built strong skills in preprocessing, EDA, feature engineering, model evaluation, and modern web development.
                     </p>
-                    
+
                     <!-- Quick Facts Grid -->
                     <h3 class="about__subtitle-facts">Quick Facts</h3>
                     <div class="about__facts">
@@ -200,42 +209,42 @@
                             <i data-lucide="graduation-cap" class="fact__icon"></i>
                             <div>
                                 <span class="fact__title">Education</span>
-                                <span class="fact__value">BCA Final Year (CGPA: 8.0)</span>
+                                <span class="fact__value">BCA (CGPA: 8.2/10)</span>
                             </div>
                         </div>
                         <div class="fact__item">
                             <i data-lucide="briefcase" class="fact__icon"></i>
                             <div>
-                                <span class="fact__title">Experience</span>
-                                <span class="fact__value">Fresher / Open for Roles</span>
+                                <span class="fact__title">Target Roles</span>
+                                <span class="fact__value">ML Intern / Entry-Level</span>
                             </div>
                         </div>
                         <div class="fact__item">
-                            <i data-lucide="code-2" class="fact__icon"></i>
+                            <i data-lucide="code" class="fact__icon"></i>
                             <div>
                                 <span class="fact__title">Primary Language</span>
-                                <span class="fact__value">Python</span>
+                                <span class="fact__value">Python &amp; JavaScript</span>
                             </div>
                         </div>
                         <div class="fact__item">
                             <i data-lucide="cpu" class="fact__icon"></i>
                             <div>
                                 <span class="fact__title">Focus Area</span>
-                                <span class="fact__value">AI/ML & Data Analysis</span>
+                                <span class="fact__value">AI/ML &amp; Data Analysis</span>
                             </div>
                         </div>
                         <div class="fact__item">
                             <i data-lucide="map-pin" class="fact__icon"></i>
                             <div>
                                 <span class="fact__title">Location</span>
-                                <span class="fact__value">Noida, India</span>
+                                <span class="fact__value">Noida, India – 201310</span>
                             </div>
                         </div>
                         <div class="fact__item">
-                            <i data-lucide="calendar" class="fact__icon"></i>
+                            <i data-lucide="languages" class="fact__icon"></i>
                             <div>
-                                <span class="fact__title">Availability</span>
-                                <span class="fact__value">Immediate (Internship/Full-time)</span>
+                                <span class="fact__title">Languages</span>
+                                <span class="fact__value">Hindi, English</span>
                             </div>
                         </div>
                     </div>
@@ -245,73 +254,68 @@
                     <div class="strength__card">
                         <div class="strength__header">
                             <i data-lucide="brain-circuit" class="strength__icon"></i>
-                            <h4>Machine Learning Focus</h4>
+                            <h4>Machine Learning Pipelines</h4>
                         </div>
-                        <p>Specialized in model selection, training, and building structured inference pipelines using scikit-learn.</p>
+                        <p>Model selection, walk-forward validation, class-imbalance handling (SMOTE), and evaluation using Scikit-learn.</p>
                     </div>
-                    
+
                     <div class="strength__card">
                         <div class="strength__header">
                             <i data-lucide="database" class="strength__icon"></i>
-                            <h4>Data Wrangling & EDA</h4>
+                            <h4>Data Analysis &amp; Feature Engineering</h4>
                         </div>
-                        <p>Handling missing values, outlier detection, data encoding, feature normalization, and visualizing distributions.</p>
+                        <p>Exploratory data analysis (EDA), preprocessing, outlier handling, scaling, encoding, and data visualization with Pandas &amp; Matplotlib.</p>
                     </div>
-                    
+
                     <div class="strength__card">
                         <div class="strength__header">
                             <i data-lucide="terminal" class="strength__icon"></i>
-                            <h4>Core Programming & DSA</h4>
+                            <h4>Full-Stack AI &amp; Core CS</h4>
                         </div>
-                        <p>Strong focus on object-oriented programming in Python/C++ and practicing data structures to build optimized solutions.</p>
+                        <p>Shipping ML models via Streamlit, React, Node.js, Express.js, and MongoDB alongside strong OOP and DSA fundamentals.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Technical Skills Section -->
+        <!-- Technical Skills Section (Synced with Updated Resume) -->
         <section class="skills section" id="skills">
             <h2 class="section__title">Technical Skills</h2>
-            <span class="section__subtitle">My toolkit for coding and model building</span>
-            
+            <span class="section__subtitle">My toolkit for coding, ML, and web apps</span>
+
             <div class="skills__container container grid">
-                <!-- Skill Category: Programming -->
                 <div class="skills__category">
                     <div class="skills__header">
                         <i data-lucide="code" class="skills__cat-icon"></i>
-                        <h3 class="skills__cat-title">Programming Languages</h3>
+                        <h3 class="skills__cat-title">Programming</h3>
                     </div>
                     <div class="skills__list">
                         <div class="skill__badge"><span class="badge__bullet"></span> Python</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Java</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> C++</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> C</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> SQL</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> JavaScript</div>
                     </div>
                 </div>
 
-                <!-- Skill Category: Machine Learning -->
                 <div class="skills__category">
                     <div class="skills__header">
                         <i data-lucide="cpu" class="skills__cat-icon"></i>
                         <h3 class="skills__cat-title">Machine Learning</h3>
                     </div>
                     <div class="skills__list">
+                        <div class="skill__badge"><span class="badge__bullet"></span> Regression</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Classification</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Supervised Learning</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Unsupervised Learning</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Regression Models</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Classification Models</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Reinforcement Learning</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Model Evaluation</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Feature Engineering</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Data Preprocessing</div>
                     </div>
                 </div>
 
-                <!-- Skill Category: Libraries -->
                 <div class="skills__category">
                     <div class="skills__header">
                         <i data-lucide="library" class="skills__cat-icon"></i>
-                        <h3 class="skills__cat-title">Python & Data Libraries</h3>
+                        <h3 class="skills__cat-title">Libraries &amp; Frameworks</h3>
                     </div>
                     <div class="skills__list">
                         <div class="skill__badge"><span class="badge__bullet"></span> NumPy</div>
@@ -319,40 +323,39 @@
                         <div class="skill__badge"><span class="badge__bullet"></span> Matplotlib</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Scikit-learn</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Streamlit</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> React</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Node.js</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Express.js</div>
                     </div>
                 </div>
 
-                <!-- Skill Category: Data Analysis -->
                 <div class="skills__category">
                     <div class="skills__header">
-                        <i data-lucide="bar-chart-3" class="skills__cat-icon"></i>
+                        <i data-lucide="chart-column" class="skills__cat-icon"></i>
                         <h3 class="skills__cat-title">Data Analysis</h3>
                     </div>
                     <div class="skills__list">
-                        <div class="skill__badge"><span class="badge__bullet"></span> Data Cleaning</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Exploratory Data Analysis (EDA)</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> EDA</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Data Preprocessing</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Feature Engineering</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Data Visualization</div>
                     </div>
                 </div>
 
-                <!-- Skill Category: Database & Core CS -->
                 <div class="skills__category">
                     <div class="skills__header">
                         <i data-lucide="binary" class="skills__cat-icon"></i>
-                        <h3 class="skills__cat-title">Databases & Core CS</h3>
+                        <h3 class="skills__cat-title">Database &amp; Core CS</h3>
                     </div>
                     <div class="skills__list">
-                        <div class="skill__badge"><span class="badge__bullet"></span> SQL</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> MySQL</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Data Structures (DSA)</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Algorithms</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> OOP principles</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> DBMS</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> MongoDB</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> OOP</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Data Structures &amp; Algorithms</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> Debugging</div>
                     </div>
                 </div>
 
-                <!-- Skill Category: Developer Tools -->
                 <div class="skills__category">
                     <div class="skills__header">
                         <i data-lucide="wrench" class="skills__cat-icon"></i>
@@ -362,62 +365,19 @@
                         <div class="skill__badge"><span class="badge__bullet"></span> Git</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> GitHub</div>
                         <div class="skill__badge"><span class="badge__bullet"></span> VS Code</div>
-                        <div class="skill__badge"><span class="badge__bullet"></span> Google Colab</div>
+                        <div class="skill__badge"><span class="badge__bullet"></span> Jupyter Notebook</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section (Highly Impressive Cards) -->
+        <!-- Projects Section (All 4 Projects from Updated Resume) -->
         <section class="projects section" id="projects">
             <h2 class="section__title">Practical Projects</h2>
-            <span class="section__subtitle">Solving problems through Machine Learning & Python</span>
-            
+            <span class="section__subtitle">Solving problems through Machine Learning &amp; Full-Stack AI</span>
+
             <div class="projects__container container grid">
-                <!-- Project 1 Card -->
-                <article class="project__card">
-                    <div class="project__image-container">
-                        <div class="project__visual-bg attr-gradient">
-                            <i data-lucide="users-2" class="project__icon-main"></i>
-                        </div>
-                    </div>
-                    <div class="project__content">
-                        <span class="project__tag">Machine Learning</span>
-                        <h3 class="project__title">Employee Attrition Prediction</h3>
-                        <p class="project__description">
-                            An end-to-end employee attrition prediction and retention analytics system using Python and Scikit-learn, featuring SMOTE for class imbalance and SHAP explainability.
-                        </p>
-                        
-                        <div class="project__problem">
-                            <strong>Problem Solved:</strong> High attrition rates cost companies resources. This model flags employees likely to leave, enabling HR teams to take proactive measures.
-                        </div>
-
-                        <div class="project__techs">
-                            <span class="project__tech-tag">Python</span>
-                            <span class="project__tech-tag">Pandas</span>
-                            <span class="project__tech-tag">Scikit-learn</span>
-                            <span class="project__tech-tag">Streamlit</span>
-                            <span class="project__tech-tag">SHAP</span>
-                        </div>
-                        
-                        <div class="project__actions">
-                            <button class="btn btn--small btn--primary open-modal" data-project="attrition">
-                                <span>View Case Study</span>
-                                <i data-lucide="book-open"></i>
-                            </button>
-                            <div class="project__links">
-                                <a href="https://github.com/Rajeev-72/employee-attrition-system" target="_blank" class="project__link-icon" title="GitHub Repository">
-                                    <i data-lucide="github"></i>
-                                </a>
-                                <a href="https://github.com/Rajeev-72/employee-attrition-system" target="_blank" class="project__link-icon" title="Live Demo">
-                                    <i data-lucide="external-link"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 2 Card -->
+                <!-- Project 1: Gold Price Prediction -->
                 <article class="project__card">
                     <div class="project__image-container">
                         <div class="project__visual-bg gold-gradient">
@@ -425,34 +385,178 @@
                         </div>
                     </div>
                     <div class="project__content">
-                        <span class="project__tag">Regression / Analytics</span>
+                        <div class="project__meta">
+                            <span class="project__tag">Regression / Time-Series</span>
+                            <span class="project__date">May 2026</span>
+                        </div>
                         <h3 class="project__title">Gold Price Prediction</h3>
                         <p class="project__description">
-                            Machine learning model built to predict gold prices using regression-based techniques from economic indicators such as SPX index, USO Oil, silver values, and currency rates.
+                            Estimates daily gold ETF (GLD) returns using S&amp;P 500, oil, silver, and EUR/USD movements across 2,290 trading days with walk-forward validation and a live Streamlit app.
                         </p>
-                        
+
                         <div class="project__problem">
-                            <strong>Problem Solved:</strong> Commodity market volatility makes investing risky. Predicts daily prices based on standard market indices to assist in financial decision-making.
+                            <strong>Key Result:</strong> Achieved <strong>R² of 0.67</strong> on returns and <strong>82% direction accuracy</strong> on held-out data with the selected Linear Regression model.
                         </div>
 
                         <div class="project__techs">
                             <span class="project__tech-tag">Python</span>
-                            <span class="project__tech-tag">Pandas</span>
-                            <span class="project__tech-tag">NumPy</span>
                             <span class="project__tech-tag">Scikit-learn</span>
-                            <span class="project__tech-tag">Random Forest</span>
+                            <span class="project__tech-tag">Streamlit</span>
+                            <span class="project__tech-tag">pytest</span>
                         </div>
-                        
+
                         <div class="project__actions">
-                            <button class="btn btn--small btn--primary open-modal" data-project="gold">
+                            <button type="button" class="btn btn--small btn--primary open-modal" data-project="gold">
                                 <span>View Case Study</span>
                                 <i data-lucide="book-open"></i>
                             </button>
                             <div class="project__links">
-                                <a href="https://github.com/Rajeev-72/Gold_price_prediction" target="_blank" class="project__link-icon" title="GitHub Repository">
-                                    <i data-lucide="github"></i>
+                                <a href="https://github.com/Rajeev-72/Gold_price_prediction" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="GitHub Repository" aria-label="Gold Price Prediction GitHub Repository">
+                                    <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                    </svg>
                                 </a>
-                                <a href="https://github.com/Rajeev-72/Gold_price_prediction" target="_blank" class="project__link-icon" title="Live Demo">
+                                <a href="https://goldpriceprediction-6zpgmuuuuut5xshs5v2hsk.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="Live Demo" aria-label="Gold Price Prediction Live Demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Employee Attrition Prediction -->
+                <article class="project__card">
+                    <div class="project__image-container">
+                        <div class="project__visual-bg attr-gradient">
+                            <i data-lucide="users" class="project__icon-main"></i>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <div class="project__meta">
+                            <span class="project__tag">Classification / Analytics</span>
+                            <span class="project__date">July 2026</span>
+                        </div>
+                        <h3 class="project__title">Employee Attrition Prediction</h3>
+                        <p class="project__description">
+                            Workforce analytics and retention dashboard predicting individual employee turnover risk, applying SMOTE to handle class imbalance across four compared classification models.
+                        </p>
+
+                        <div class="project__problem">
+                            <strong>Key Result:</strong> Achieved <strong>ROC-AUC of 0.855</strong> and <strong>70% recall</strong> using Logistic Regression in an interactive Streamlit dashboard.
+                        </div>
+
+                        <div class="project__techs">
+                            <span class="project__tech-tag">Python</span>
+                            <span class="project__tech-tag">Scikit-learn</span>
+                            <span class="project__tech-tag">Pandas</span>
+                            <span class="project__tech-tag">SMOTE</span>
+                            <span class="project__tech-tag">Streamlit</span>
+                        </div>
+
+                        <div class="project__actions">
+                            <button type="button" class="btn btn--small btn--primary open-modal" data-project="attrition">
+                                <span>View Case Study</span>
+                                <i data-lucide="book-open"></i>
+                            </button>
+                            <div class="project__links">
+                                <a href="https://github.com/Rajeev-72/employee-attrition-system" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="GitHub Repository" aria-label="Employee Attrition Prediction GitHub Repository">
+                                    <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Sahi Pick -->
+                <article class="project__card">
+                    <div class="project__image-container">
+                        <div class="project__visual-bg sahi-gradient">
+                            <i data-lucide="scan-line" class="project__icon-main"></i>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <div class="project__meta">
+                            <span class="project__tag">ML Web App</span>
+                            <span class="project__date">Aug 2026 – Sep 2026</span>
+                        </div>
+                        <h3 class="project__title">Sahi Pick – Nutrition Analyzer</h3>
+                        <p class="project__description">
+                            ML-powered web app simplifying food labels with product comparison, healthier swaps, allergen alerts, Nutri-Score 2023 formula, and in-browser NOVA classification.
+                        </p>
+
+                        <div class="project__problem">
+                            <strong>Key Result:</strong> Achieved <strong>84.4% held-out accuracy</strong> and <strong>0.85 macro-F1</strong> on NOVA food processing classification using a gradient-boosted classifier.
+                        </div>
+
+                        <div class="project__techs">
+                            <span class="project__tech-tag">JavaScript</span>
+                            <span class="project__tech-tag">Python</span>
+                            <span class="project__tech-tag">Scikit-learn</span>
+                            <span class="project__tech-tag">Open Food Facts API</span>
+                        </div>
+
+                        <div class="project__actions">
+                            <button type="button" class="btn btn--small btn--primary open-modal" data-project="sahipick">
+                                <span>View Case Study</span>
+                                <i data-lucide="book-open"></i>
+                            </button>
+                            <div class="project__links">
+                                <a href="https://github.com/Rajeev-72/sahi-pick-ml" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="GitHub Repository" aria-label="Sahi Pick GitHub Repository">
+                                    <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                    </svg>
+                                </a>
+                                <a href="https://sahi-pick-ml-ml.vercel.app/" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="Live Demo" aria-label="Sahi Pick Live Demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Assist AI -->
+                <article class="project__card">
+                    <div class="project__image-container">
+                        <div class="project__visual-bg assist-gradient">
+                            <i data-lucide="message-square-code" class="project__icon-main"></i>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <div class="project__meta">
+                            <span class="project__tag">Full-Stack AI</span>
+                            <span class="project__date">Oct 2026 – Dec 2026</span>
+                        </div>
+                        <h3 class="project__title">Assist AI – Support Platform</h3>
+                        <p class="project__description">
+                            Full-stack customer support platform featuring AI chat, saved conversations, threaded support tickets, and role-based authentication for customer and admin workflows.
+                        </p>
+
+                        <div class="project__problem">
+                            <strong>Key Result:</strong> Ensures high availability during provider outages via automatic fallback from <strong>Gemini → Groq → demo mode</strong>.
+                        </div>
+
+                        <div class="project__techs">
+                            <span class="project__tech-tag">React</span>
+                            <span class="project__tech-tag">Node.js</span>
+                            <span class="project__tech-tag">Express.js</span>
+                            <span class="project__tech-tag">MongoDB</span>
+                            <span class="project__tech-tag">Gemini &amp; Groq</span>
+                        </div>
+
+                        <div class="project__actions">
+                            <button type="button" class="btn btn--small btn--primary open-modal" data-project="assistai">
+                                <span>View Case Study</span>
+                                <i data-lucide="book-open"></i>
+                            </button>
+                            <div class="project__links">
+                                <a href="https://github.com/Rajeev-72/assist-ai" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="GitHub Repository" aria-label="Assist AI GitHub Repository">
+                                    <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                    </svg>
+                                </a>
+                                <a href="https://assist-ai-frontend-6juh.onrender.com/" target="_blank" rel="noopener noreferrer" class="project__link-icon" title="Live Demo" aria-label="Assist AI Live Demo">
                                     <i data-lucide="external-link"></i>
                                 </a>
                             </div>
@@ -462,24 +566,24 @@
             </div>
         </section>
 
-        <!-- Project Case Study Modal (Shared Dialog overlay) -->
-        <div class="modal" id="project-modal" aria-hidden="true" role="dialog">
+        <!-- Project Case Study Modal -->
+        <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
             <div class="modal__content">
-                <button class="modal__close" id="modal-close" aria-label="Close Case Study">
+                <button type="button" class="modal__close" id="modal-close" aria-label="Close Case Study">
                     <i data-lucide="x"></i>
                 </button>
                 <div class="modal__body" id="modal-body-content">
-                    <!-- Javascript will inject correct project case study here -->
+                    <!-- JavaScript injects the selected case study here -->
                 </div>
             </div>
         </div>
 
-        <!-- What I Bring Section (Recruiter Focused) -->
+        <!-- What I Bring Section -->
         <section class="what-i-bring section">
             <div class="container">
                 <h2 class="section__title">What I Bring</h2>
                 <span class="section__subtitle">Why hire a dedicated fresher like me?</span>
-                
+
                 <div class="bring__grid grid">
                     <div class="bring__card">
                         <div class="bring__icon-wrapper">
@@ -487,7 +591,7 @@
                         </div>
                         <h3 class="bring__title">Structured Problem Solving</h3>
                         <p class="bring__description">
-                            I continuously practice Data Structures and Algorithms to improve logical thinking, write clean code, and debug complex problem-solving logic.
+                            Consistent Data Structures &amp; Algorithms practice to write clean, maintainable code and debug complex logic systematically.
                         </p>
                     </div>
 
@@ -495,9 +599,9 @@
                         <div class="bring__icon-wrapper">
                             <i data-lucide="settings-2" class="bring__icon"></i>
                         </div>
-                        <h3 class="bring__title">Machine Learning Pipeline Focus</h3>
+                        <h3 class="bring__title">ML Pipeline Rigor</h3>
                         <p class="bring__description">
-                            I focus on the complete pipeline: preprocessing data, cleaning outliers, engineering key features, training estimators, and performing rigorous cross-validation.
+                            Focus on end-to-end integrity: preprocessing, SMOTE imbalance handling, walk-forward validation, and measurable evaluation metrics.
                         </p>
                     </div>
 
@@ -505,9 +609,9 @@
                         <div class="bring__icon-wrapper">
                             <i data-lucide="terminal" class="bring__icon"></i>
                         </div>
-                        <h3 class="bring__title">Python Programming</h3>
+                        <h3 class="bring__title">Python &amp; Full-Stack Delivery</h3>
                         <p class="bring__description">
-                            I use Python extensively for data manipulation (Pandas/NumPy), statistical visualization (Matplotlib), and deploying predictive dashboards (Streamlit).
+                            Comfortable taking models from Jupyter notebooks into deployed Streamlit dashboards and React/Node.js web applications.
                         </p>
                     </div>
 
@@ -515,51 +619,49 @@
                         <div class="bring__icon-wrapper">
                             <i data-lucide="trending-up" class="bring__icon"></i>
                         </div>
-                        <h3 class="bring__title">Continuous Learning</h3>
+                        <h3 class="bring__title">Fast Continuous Learning</h3>
                         <p class="bring__description">
-                            As a final year student, I adapt rapidly. I stay current with ML papers, participate in coding contests, and continuously implement projects from scratch.
+                            Maintained an 8.2/10 CGPA while shipping four complete projects across ML, browser inference, and full-stack LLM integration.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Education Section (Concise timeline) -->
+        <!-- Education Section (Synced with Updated Resume) -->
         <section class="education section" id="education">
             <h2 class="section__title">Education</h2>
-            <span class="section__subtitle">My academic timeline & foundations</span>
-            
+            <span class="section__subtitle">My academic timeline &amp; foundations</span>
+
             <div class="education__container container">
                 <div class="timeline">
-                    <!-- Education 1 -->
                     <div class="timeline__item">
                         <div class="timeline__marker"></div>
                         <div class="timeline__content">
-                            <span class="timeline__date">September 2024 - Present</span>
+                            <span class="timeline__date">Sep 2024 – Present</span>
                             <h3 class="timeline__title">Bachelor of Computer Applications (BCA)</h3>
                             <span class="timeline__institution">Galgotias University | Greater Noida, U.P.</span>
-                            <p class="timeline__desc font-semibold">CGPA: 8.0</p>
+                            <p class="timeline__desc font-semibold">CGPA: 8.2 / 10</p>
                             <p class="timeline__desc">
-                                Gaining deep theoretical and practical understanding of computing fundamentals and databases.
+                                Building strong theoretical and practical foundations in Python, Machine Learning, Databases, and Computer Science.
                             </p>
                             <div class="timeline__tags">
                                 <span class="timeline__tag">Machine Learning</span>
                                 <span class="timeline__tag">Python Programming</span>
-                                <span class="timeline__tag">Data Structures & Algorithms</span>
+                                <span class="timeline__tag">Data Structures &amp; Algorithms</span>
                                 <span class="timeline__tag">DBMS</span>
                                 <span class="timeline__tag">Computer Networks</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Education 2 -->
                     <div class="timeline__item">
                         <div class="timeline__marker"></div>
                         <div class="timeline__content">
-                            <span class="timeline__date">June 2023 - April 2024</span>
-                            <h3 class="timeline__title">Senior Secondary School (12th)</h3>
-                            <span class="timeline__institution">Laxmi S N Senior Secondary School | Bari, Dholpur, Rajasthan</span>
-                            <p class="timeline__desc font-semibold">PCM Grade: 70.40%</p>
+                            <span class="timeline__date">2023 – 2024</span>
+                            <h3 class="timeline__title">Senior Secondary School (12th) – PCM</h3>
+                            <span class="timeline__institution">Laxmi S N Senior Secondary School | Rajasthan</span>
+                            <p class="timeline__desc font-semibold">Grade: 70.40%</p>
                             <div class="timeline__tags">
                                 <span class="timeline__tag">Physics, Chemistry, Maths (PCM)</span>
                                 <span class="timeline__tag">Ajmer Board</span>
@@ -567,13 +669,12 @@
                         </div>
                     </div>
 
-                    <!-- Education 3 -->
                     <div class="timeline__item">
                         <div class="timeline__marker"></div>
                         <div class="timeline__content">
-                            <span class="timeline__date">June 2021 - April 2022</span>
+                            <span class="timeline__date">2021 – 2022</span>
                             <h3 class="timeline__title">Secondary School (10th)</h3>
-                            <span class="timeline__institution">Govt Sr Sec School | Bari, Dholpur, Rajasthan</span>
+                            <span class="timeline__institution">Govt. Sr. Sec. School | Rajasthan</span>
                             <p class="timeline__desc font-semibold">Grade: 64.83%</p>
                             <div class="timeline__tags">
                                 <span class="timeline__tag">General Science</span>
@@ -594,16 +695,16 @@
                         <i data-lucide="file-text" class="resume__card-icon"></i>
                     </div>
                     <div class="resume__content">
-                        <h2 class="resume__title">Want to know more about my experience and skills?</h2>
+                        <h2 class="resume__title">Want a concise overview of my experience and skills?</h2>
                         <p class="resume__description">
-                            Download my complete, printer-friendly resume or view it in your browser to see a detailed summary of my coursework, academic labs, and projects.
+                            View or download my updated resume PDF for a complete summary of my technical skills, projects with metrics, and academic background.
                         </p>
                         <div class="resume__actions">
-                            <a href="Rajeev_Mangal_Resume.pdf" target="_blank" class="btn btn--primary">
+                            <a href="Rajeev_Mangal_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
                                 <span>View Resume</span>
                                 <i data-lucide="eye"></i>
                             </a>
-                            <a href="Rajeev_Mangal_Resume.pdf" target="_blank" class="btn btn--secondary" download="Rajeev_Mangal_Resume.pdf">
+                            <a href="Rajeev_Mangal_Resume.pdf" class="btn btn--secondary" download="Rajeev_Mangal_Resume.pdf">
                                 <span>Download PDF</span>
                                 <i data-lucide="download"></i>
                             </a>
@@ -616,24 +717,26 @@
         <!-- GitHub / Coding Section -->
         <section class="coding section">
             <div class="container">
-                <h2 class="section__title">Coding & Open Source</h2>
+                <h2 class="section__title">Coding &amp; Open Source</h2>
                 <span class="section__subtitle">My public repository contributions</span>
-                
+
                 <div class="coding__grid grid">
                     <div class="coding__info">
                         <h3 class="coding__title">Active on GitHub</h3>
                         <p class="coding__description">
-                            I publish my projects, assignment implementations, and data pipelines on GitHub. You can examine the structure of my code, commit frequency, and documentation habits directly online.
+                            I publish my ML pipelines, full-stack AI applications, and DSA practice on GitHub. Browse my repositories to review code structure, commits, and documentation.
                         </p>
-                        
+
                         <div class="coding__links">
-                            <a href="https://github.com/Rajeev-72" target="_blank" class="btn btn--secondary">
-                                <i data-lucide="github"></i>
+                            <a href="https://github.com/Rajeev-72" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                                <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                </svg>
                                 <span>Explore My GitHub Profile</span>
                             </a>
                         </div>
                     </div>
-                    
+
                     <div class="coding__repos">
                         <h4 class="repos__title">Featured Repositories</h4>
                         <div class="repos__loading" id="repos-loader">
@@ -641,7 +744,7 @@
                             <span>Fetching live repositories...</span>
                         </div>
                         <div class="repos__list" id="repos-container" style="display: none;">
-                            <!-- Dynamically loaded with Javascript -->
+                            <!-- Dynamically loaded safely with JavaScript -->
                         </div>
                     </div>
                 </div>
@@ -651,37 +754,33 @@
         <!-- Currently Learning Section -->
         <section class="learning section">
             <div class="container">
-                <h2 class="section__title">Currently Learning & Mastering</h2>
+                <h2 class="section__title">Currently Learning &amp; Mastering</h2>
                 <span class="section__subtitle">Expanding my skill capabilities daily</span>
-                
+
                 <div class="learning__list grid">
                     <div class="learning__item">
                         <i data-lucide="sparkles" class="learning__icon"></i>
-                        <span>Advanced Machine Learning (Ensembles & Tuning)</span>
+                        <span>Advanced Machine Learning (Ensembles &amp; Tuning)</span>
                     </div>
                     <div class="learning__item">
                         <i data-lucide="git-branch" class="learning__icon"></i>
-                        <span>Data Structures & Algorithms (Advanced Practice)</span>
+                        <span>Data Structures &amp; Algorithms</span>
                     </div>
                     <div class="learning__item">
                         <i data-lucide="database" class="learning__icon"></i>
-                        <span>SQL (Advanced Query Tuning & Relational Joins)</span>
+                        <span>SQL (Query Optimization &amp; Joins)</span>
                     </div>
                     <div class="learning__item">
-                        <i data-lucide="cloud-lightning" class="learning__icon"></i>
-                        <span>Model Deployment & API Development (FastAPI)</span>
-                    </div>
-                    <div class="learning__item">
-                        <i data-lucide="layout" class="learning__icon"></i>
-                        <span>Streamlit Dashboard Deployment</span>
-                    </div>
-                    <div class="learning__item">
-                        <i data-lucide="github" class="learning__icon"></i>
-                        <span>Git Version Control & Collaboration</span>
+                        <i data-lucide="zap" class="learning__icon"></i>
+                        <span>Model Deployment &amp; APIs (FastAPI / Node.js)</span>
                     </div>
                     <div class="learning__item">
                         <i data-lucide="panels-top-left" class="learning__icon"></i>
-                        <span>Building end-to-end Practical AI/ML Projects</span>
+                        <span>Interactive AI Web Apps (React &amp; Streamlit)</span>
+                    </div>
+                    <div class="learning__item">
+                        <i data-lucide="git-pull-request" class="learning__icon"></i>
+                        <span>Testing, CI &amp; Version Control</span>
                     </div>
                 </div>
             </div>
@@ -693,7 +792,7 @@
                 <div class="goal__box">
                     <h2 class="goal__title">Career Goal</h2>
                     <p class="goal__description">
-                        "I'm currently looking for opportunities where I can apply my Python, Machine Learning, and problem-solving skills, contribute to real-world projects, and learn from experienced professionals."
+                        "I'm currently seeking an internship or entry-level role in Machine Learning where I can apply my Python, data analysis, and problem-solving skills to real-world systems and learn from experienced engineers."
                     </p>
                     <div class="goal__cta">
                         <span class="goal__cta-text">Have an opportunity for me?</span>
@@ -709,17 +808,16 @@
         <!-- Contact Section -->
         <section class="contact section" id="contact">
             <h2 class="section__title">Let's Work Together</h2>
-            <span class="section__subtitle">Get in touch for internships & entry-level roles</span>
-            
+            <span class="section__subtitle">Get in touch for internships &amp; entry-level roles</span>
+
             <div class="contact__container container grid">
                 <!-- Info cards -->
                 <div class="contact__info-box">
                     <p class="contact__lead">
-                        I am open to internships, entry-level opportunities, collaborative project opportunities, and paths to grow in AI/ML and software technology.
+                        I am open to internships, entry-level opportunities, collaborative AI/ML projects, and conversations with engineering teams.
                     </p>
-                    
+
                     <div class="contact__details">
-                        <!-- Email -->
                         <div class="contact__card">
                             <i data-lucide="mail" class="contact__icon"></i>
                             <div>
@@ -728,28 +826,29 @@
                             </div>
                             <a href="mailto:rajeevmangal1510@gmail.com" class="contact__card-btn">Send Email <i data-lucide="arrow-right"></i></a>
                         </div>
-                        
-                        <!-- LinkedIn -->
+
                         <div class="contact__card">
-                            <i data-lucide="linkedin" class="contact__icon"></i>
+                            <svg class="contact__icon brand-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
                             <div>
                                 <h4 class="contact__card-title">LinkedIn</h4>
-                                <p class="contact__card-value">linkedin.com/in/rajeev-mangal-7a5b5a337/</p>
+                                <p class="contact__card-value">linkedin.com/in/rajeev-mangal-7a5b5a337</p>
                             </div>
-                            <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" class="contact__card-btn">Connect <i data-lucide="arrow-right"></i></a>
+                            <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" rel="noopener noreferrer" class="contact__card-btn">Connect <i data-lucide="arrow-right"></i></a>
                         </div>
-                        
-                        <!-- GitHub -->
+
                         <div class="contact__card">
-                            <i data-lucide="github" class="contact__icon"></i>
+                            <svg class="contact__icon brand-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
                             <div>
                                 <h4 class="contact__card-title">GitHub</h4>
                                 <p class="contact__card-value">github.com/Rajeev-72</p>
                             </div>
-                            <a href="https://github.com/Rajeev-72" target="_blank" class="contact__card-btn">View GitHub <i data-lucide="arrow-right"></i></a>
+                            <a href="https://github.com/Rajeev-72" target="_blank" rel="noopener noreferrer" class="contact__card-btn">View GitHub <i data-lucide="arrow-right"></i></a>
                         </div>
 
-                        <!-- Phone -->
                         <div class="contact__card" id="phone-card">
                             <i data-lucide="phone" class="contact__icon"></i>
                             <div>
@@ -761,51 +860,51 @@
                     </div>
                 </div>
 
-                <!-- Contact Form -->
+                <!-- Contact Form (direct delivery via FormSubmit.co, no mail app needed) -->
                 <div class="contact__form-container">
-                    <form action="#" class="contact__form" id="contact-form" novalidate>
+                    <form action="https://formsubmit.co/rajeevmangal1510@gmail.com" method="POST" class="contact__form" id="contact-form" novalidate>
+                        <!-- Spam honeypot -->
+                        <input type="checkbox" name="botcheck" id="form-botcheck" class="form__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
                         <div class="form__group">
                             <label for="form-name" class="form__label">Full Name</label>
                             <div class="input-wrapper">
                                 <i data-lucide="user" class="input-icon"></i>
-                                <input type="text" id="form-name" placeholder="John Doe" class="form__input" required>
+                                <input type="text" id="form-name" name="name" placeholder="Your name" class="form__input" autocomplete="name" aria-invalid="false" aria-describedby="name-error" required>
                             </div>
-                            <span class="form__error" id="name-error">Please enter your name</span>
+                            <span class="form__error" id="name-error" role="alert">Please enter your name</span>
                         </div>
 
                         <div class="form__group">
                             <label for="form-email" class="form__label">Email Address</label>
                             <div class="input-wrapper">
                                 <i data-lucide="mail" class="input-icon"></i>
-                                <input type="email" id="form-email" placeholder="john@example.com" class="form__input" required>
+                                <input type="email" id="form-email" name="email" placeholder="you@example.com" class="form__input" autocomplete="email" aria-invalid="false" aria-describedby="email-error" required>
                             </div>
-                            <span class="form__error" id="email-error">Please enter a valid email address</span>
+                            <span class="form__error" id="email-error" role="alert">Please enter a valid email address</span>
                         </div>
 
                         <div class="form__group">
                             <label for="form-subject" class="form__label">Subject</label>
                             <div class="input-wrapper">
-                                <i data-lucide="text" class="input-icon"></i>
-                                <input type="text" id="form-subject" placeholder="Opportunity details" class="form__input" required>
+                                <i data-lucide="type" class="input-icon"></i>
+                                <input type="text" id="form-subject" name="subject" placeholder="Opportunity details" class="form__input" aria-invalid="false" aria-describedby="subject-error" required>
                             </div>
-                            <span class="form__error" id="subject-error">Please enter a subject</span>
+                            <span class="form__error" id="subject-error" role="alert">Please enter a subject</span>
                         </div>
 
                         <div class="form__group">
                             <label for="form-message" class="form__label">Your Message</label>
-                            <textarea id="form-message" cols="30" rows="6" placeholder="Hi Rajeev, I'd like to talk about..." class="form__input form__textarea" required></textarea>
-                            <span class="form__error" id="message-error">Please enter your message</span>
+                            <textarea id="form-message" name="message" cols="30" rows="6" placeholder="Hi Rajeev, I'd like to talk about..." class="form__input form__textarea" aria-invalid="false" aria-describedby="message-error" required></textarea>
+                            <span class="form__error" id="message-error" role="alert">Please enter your message</span>
                         </div>
 
-                        <!-- Form status banner (Success / Configuration notification) -->
-                        <div class="form__status" id="form-status" style="display: none;">
-                            <i data-lucide="info" class="status-icon"></i>
-                            <p class="status-text"></p>
-                        </div>
+                        <!-- Form status banner -->
+                        <div class="form__status" id="form-status" role="status" aria-live="polite" style="display: none;"></div>
 
-                        <button type="submit" class="btn btn--primary form__btn">
-                            <span>Send Message</span>
-                            <i data-lucide="send"></i>
+                        <button type="submit" class="btn btn--primary form__btn" id="form-submit-btn">
+                            <span id="form-submit-text">Send Message</span>
+                            <i data-lucide="send" id="form-submit-icon"></i>
                         </button>
                     </form>
                 </div>
@@ -820,7 +919,7 @@
             <div class="footer__content">
                 <a href="#home" class="footer__logo">Rajeev<span class="highlight">.M</span></a>
                 <p class="footer__subtitle">AI/ML Engineer | Python Developer</p>
-                <p class="footer__text">Building data pipelines and model inference interfaces.</p>
+                <p class="footer__text">Building machine learning pipelines and full-stack AI applications.</p>
             </div>
 
             <div class="footer__links-group">
@@ -838,24 +937,28 @@
             <div class="footer__socials-group">
                 <h4 class="footer__title">Connect</h4>
                 <div class="footer__socials">
-                    <a href="https://github.com/Rajeev-72" target="_blank" class="footer__social-link" title="GitHub">
-                        <i data-lucide="github"></i>
+                    <a href="https://github.com/Rajeev-72" target="_blank" rel="noopener noreferrer" class="footer__social-link" title="GitHub" aria-label="GitHub profile">
+                        <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                        </svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" class="footer__social-link" title="LinkedIn">
-                        <i data-lucide="linkedin"></i>
+                    <a href="https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/" target="_blank" rel="noopener noreferrer" class="footer__social-link" title="LinkedIn" aria-label="LinkedIn profile">
+                        <svg class="brand-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
                     </a>
-                    <a href="mailto:rajeevmangal1510@gmail.com" class="footer__social-link" title="Email">
+                    <a href="mailto:rajeevmangal1510@gmail.com" class="footer__social-link" title="Email" aria-label="Send email to Rajeev Mangal">
                         <i data-lucide="mail"></i>
                     </a>
                 </div>
             </div>
         </div>
         <div class="footer__copy container">
-            <p>&copy; 2026 Rajeev Mangal. All rights reserved. Designed for recruiter impact.</p>
+            <p>&copy; 2026 Rajeev Mangal. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Main JavaScript -->
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
